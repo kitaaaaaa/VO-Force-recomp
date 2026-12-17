@@ -16,6 +16,7 @@ set(FORCE_SOURCES
     src/stl_compat.cpp
     src/debug_tools.cpp
     src/game_files.cpp
+    src/performance.cpp
 )
 
 if(WIN32)

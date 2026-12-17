@@ -13,6 +13,7 @@
 
 #include "debug_tools.h"
 #include "game_files.h"
+#include "performance.h"
 
 class ForceApp : public rex::ReXApp {
  public:
@@ -31,6 +32,7 @@ class ForceApp : public rex::ReXApp {
   }
   // void OnLoadXexImage(std::string& xex_image) override {}
   void OnPostLoadXexImage() override {
+    force::ApplyProcessPerformanceSettings();
     force::DumpGuestImageIfRequested(runtime());
   }
   // void OnPostSetup() override {}
