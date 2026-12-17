@@ -33,6 +33,7 @@ class ForceApp : public rex::ReXApp {
   // void OnLoadXexImage(std::string& xex_image) override {}
   void OnPostLoadXexImage() override {
     force::ApplyProcessPerformanceSettings();
+    force::ApplyRendererDefaults();
     force::DumpGuestImageIfRequested(runtime());
   }
   // void OnPostSetup() override {}
